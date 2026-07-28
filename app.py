@@ -108,6 +108,8 @@ st.markdown("""
     --text-muted: #8892b0; --border: rgba(100, 255, 218, 0.15);
 }
 .stApp {background: linear-gradient(180deg, #0a0e1a 0%, #0d1220 50%, #0a0e1a 100%); color: var(--text);}
+    .block-container {padding: 2rem 1rem !important; max-width: 100% !important;}
+    section[data-testid="stSidebar"] {width: 240px !important;}
 #MainMenu, footer, header {visibility: hidden;}
 * {font-family: 'Inter', sans-serif !important;}
 h1, h2, h3 {color: var(--text) !important;}
